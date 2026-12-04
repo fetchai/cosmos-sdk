@@ -21,6 +21,10 @@ jobs:
       # permission, so security-events alone left the token unable to read
       # the repo and the checkout failed with "repository not found".
       contents: read
+      # the SARIF upload reads its own workflow run (to detect the PR) via
+      # the Actions API - denied with "Resource not accessible by
+      # integration" without actions: read.
+      actions: read
       security-events: write
 
     runs-on: ubuntu-latest
