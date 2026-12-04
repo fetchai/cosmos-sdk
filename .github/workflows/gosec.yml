@@ -16,6 +16,11 @@ on:
 jobs:
   Gosec:
     permissions:
+      # contents is required for actions/checkout to fetch this private
+      # repository: specifying any permissions block zeroes every unspecified
+      # permission, so security-events alone left the token unable to read
+      # the repo and the checkout failed with "repository not found".
+      contents: read
       security-events: write
 
     runs-on: ubuntu-latest
