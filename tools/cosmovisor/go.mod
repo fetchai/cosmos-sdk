@@ -130,7 +130,7 @@ require (
 	github.com/gsterjov/go-libsecret v0.0.0-20161001094733-a6f4afe4910c // indirect
 	github.com/hashicorp/aws-sdk-go-base/v2 v2.0.0-beta.72 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
-	github.com/hashicorp/go-getter v1.7.7 // indirect
+	github.com/hashicorp/go-getter v1.8.6 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
 	github.com/hashicorp/go-immutable-radix v1.3.1 // indirect
 	github.com/hashicorp/go-metrics v0.5.4 // indirect
@@ -250,12 +250,6 @@ replace (
 	//// https://github.com/advisories/GHSA-p22h-3m2v-cmgh
 	//replace github.com/cosmos/cosmos-sdk => github.com/cosmos/cosmos-sdk v0.53.7
 	github.com/cosmos/cosmos-sdk => ../../.
-	// Fix for following 2 vulnerabilities:
-	// CVE-2025-8959: HashiCorp go-getter Vulnerable to Symlink Attacks
-	// https://github.com/advisories/GHSA-wjrx-6529-hcj3
-	// CVE-2026-4660: HashiCorp's go-getter library may allow arbitrary file reads
-	// https://github.com/advisories/GHSA-92mm-2pjq-r785
-	github.com/hashicorp/go-getter => github.com/hashicorp/go-getter v1.8.6
 	// Upgrading due to bumping up the go compiler to v1.25
 	golang.org/x/tools => golang.org/x/tools v0.36.0
 )
