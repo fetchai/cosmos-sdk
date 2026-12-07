@@ -71,6 +71,7 @@ require (
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/cncf/xds/go v0.0.0-20251210132809-ee656c7534f5 // indirect
 	github.com/cockroachdb/errors v1.12.0 // indirect
@@ -241,10 +242,6 @@ replace (
 )
 
 replace (
-	// Fix GHSA-c32p-wcqj-j677 vulnerability: CometBFT has inconsistencies between how commit signatures are verified and
-	// how block time is derived
-	// https://github.com/advisories/GHSA-c32p-wcqj-j677
-	github.com/cometbft/cometbft => github.com/cometbft/cometbft v0.38.21
 	//// Fix GHSA-p22h-3m2v-cmgh vulnerability: Cosmos SDK's Integer Overflow vulnerability in its Validator Rewards pool can
 	//// cause a chain halt
 	//// https://github.com/advisories/GHSA-p22h-3m2v-cmgh
