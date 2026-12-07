@@ -212,3 +212,5 @@ retract (
 	// do not use
 	v0.43.0
 )
+
+replace cosmossdk.io/api => ./api
