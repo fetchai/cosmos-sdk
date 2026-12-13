@@ -1,6 +1,6 @@
 module cosmossdk.io/tools/cosmovisor
 
-go 1.25.8
+go 1.26.0
 
 require (
 	cosmossdk.io/log v1.6.1
@@ -125,13 +125,13 @@ require (
 	github.com/googleapis/gax-go/v2 v2.17.0 // indirect
 	github.com/gorilla/handlers v1.5.2 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
-	github.com/gorilla/websocket v1.5.3 // indirect
+	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4 // indirect
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway v1.16.0 // indirect
 	github.com/gsterjov/go-libsecret v0.0.0-20161001094733-a6f4afe4910c // indirect
 	github.com/hashicorp/aws-sdk-go-base/v2 v2.0.0-beta.72 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
-	github.com/hashicorp/go-getter v1.7.7 // indirect
+	github.com/hashicorp/go-getter v1.8.6 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
 	github.com/hashicorp/go-immutable-radix v1.3.1 // indirect
 	github.com/hashicorp/go-metrics v0.5.4 // indirect
@@ -203,14 +203,15 @@ require (
 	go.yaml.in/yaml/v2 v2.4.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/arch v0.17.0 // indirect
-	golang.org/x/crypto v0.55.0 // indirect
+	golang.org/x/crypto v0.58.1-0.20261009181718-2f1f834330b2 // indirect
+	golang.org/x/crypto/openpgp v0.1.0-deprecated // indirect
 	golang.org/x/exp v0.0.0-20250305212735-054e65f0b394 // indirect
-	golang.org/x/net v0.58.0 // indirect
+	golang.org/x/net v0.60.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/term v0.45.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/term v0.47.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	google.golang.org/api v0.271.0 // indirect
 	google.golang.org/genproto v0.0.0-20260128011058-8636f8732409 // indirect
@@ -228,16 +229,4 @@ require (
 // https://github.com/advisories/GHSA-78h2-9frx-2jm8
 replace github.com/go-jose/go-jose/v4 => github.com/go-jose/go-jose/v4 v4.1.4
 
-replace (
-	//// Fix GHSA-p22h-3m2v-cmgh vulnerability: Cosmos SDK's Integer Overflow vulnerability in its Validator Rewards pool can
-	//// cause a chain halt
-	//// https://github.com/advisories/GHSA-p22h-3m2v-cmgh
-	//replace github.com/cosmos/cosmos-sdk => github.com/cosmos/cosmos-sdk v0.53.7
-	github.com/cosmos/cosmos-sdk => ../../.
-	// Fix for following 2 vulnerabilities:
-	// CVE-2025-8959: HashiCorp go-getter Vulnerable to Symlink Attacks
-	// https://github.com/advisories/GHSA-wjrx-6529-hcj3
-	// CVE-2026-4660: HashiCorp's go-getter library may allow arbitrary file reads
-	// https://github.com/advisories/GHSA-92mm-2pjq-r785
-	github.com/hashicorp/go-getter => github.com/hashicorp/go-getter v1.8.6
-)
+replace github.com/cosmos/cosmos-sdk => ../../.
