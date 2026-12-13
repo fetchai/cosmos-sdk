@@ -40,6 +40,7 @@ require (
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/chzyer/readline v1.5.1 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/cockroachdb/fifo v0.0.0-20240606204812-0bbfbd93a7ce // indirect
 	github.com/cockroachdb/logtags v0.0.0-20241215232642-bb51bb14a506 // indirect
@@ -167,20 +168,4 @@ require (
 
 replace cosmossdk.io/api => ../../api
 
-// Upgrading due to bumping up the go compiler to v1.25
-replace golang.org/x/tools => golang.org/x/tools v0.36.0
-
-// Fix GHSA-p77j-4mvh-x3m3 vulnerability: gRPC-Go has an authorization bypass via missing leading slash in :path
-// https://github.com/advisories/GHSA-p77j-4mvh-x3m3
-replace google.golang.org/grpc => google.golang.org/grpc v1.79.3
-
-// Fix GHSA-c32p-wcqj-j677 vulnerability: CometBFT has inconsistencies between how commit signatures are verified and
-// how block time is derived
-// https://github.com/advisories/GHSA-c32p-wcqj-j677
-replace github.com/cometbft/cometbft => github.com/cometbft/cometbft v0.38.21
-
-//// Fix GHSA-p22h-3m2v-cmgh vulnerability: Cosmos SDK's Integer Overflow vulnerability in its Validator Rewards pool can
-//// cause a chain halt
-//// https://github.com/advisories/GHSA-p22h-3m2v-cmgh
-//replace github.com/cosmos/cosmos-sdk => github.com/cosmos/cosmos-sdk v0.53.7
 replace github.com/cosmos/cosmos-sdk => ../../.

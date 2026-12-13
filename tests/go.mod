@@ -128,7 +128,7 @@ require (
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/google/btree v1.1.3 // indirect
-	github.com/google/flatbuffers v2.0.8+incompatible // indirect
+	github.com/google/flatbuffers v23.5.26+incompatible // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/orderedcode v0.0.1 // indirect
 	github.com/google/s2a-go v0.1.9 // indirect
@@ -254,4 +254,10 @@ replace (
 	// Fix upstream GHSA-h395-qcrw-5vmq and GHSA-3vp4-m3rf-835h vulnerabilities.
 	// TODO Remove it: https://github.com/cosmos/cosmos-sdk/issues/10409
 	github.com/gin-gonic/gin => github.com/gin-gonic/gin v1.9.1
+	// Fix for following 2 vulnerabilities:
+	// CVE-2025-8959: HashiCorp go-getter Vulnerable to Symlink Attacks
+	// https://github.com/advisories/GHSA-wjrx-6529-hcj3
+	// CVE-2026-4660: HashiCorp's go-getter library may allow arbitrary file reads
+	// https://github.com/advisories/GHSA-92mm-2pjq-r785
+	github.com/hashicorp/go-getter => github.com/hashicorp/go-getter v1.8.6
 )
